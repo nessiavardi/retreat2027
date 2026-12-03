@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<base href="/retreat2027/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ריטריט עסקי 2027 | יום סדנאות לבעלות עסקים · 14.12 תל אביב</title>
+<meta name="description" content="יום סדנאות לבעלות עסקים לקראת 2027, עם נסיה ורדי וזיו נבון. חזון, תוכן UGC, עוזרת AI ולוח חזון. 14 בדצמבר, זבולון 4 תל אביב. 20 מקומות, 279 ₪.">
+<meta name="theme-color" content="#E7DAC8">
+<link rel="icon" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="את לא רק בעלת עסק · ריטריט עסקי 2027">
+<meta property="og:description" content="יום סדנאות לבעלות עסקים, 14 בדצמבר בתל אביב. חזון, UGC, AI ולוח חזון. 20 מקומות בלבד.">
+<meta property="og:url" content="https://nessdigital360.com/retreat2027/">
+<meta property="og:image" content="https://nessdigital360.com/retreat2027/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://nessdigital360.com/retreat2027/assets/og.jpg">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;padding:0;background:#E7DAC8;color:#3B2317}
+  img{max-width:100%}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Suez+One&family=Karantina:wght@700&family=Gveret+Levin+AlefAlefAlef&family=Assistant:wght@300;400;600;700;800&display=swap">
+<style>
+  :root{
+    --board:#E7DAC8;
+    --board-2:#DCCDB8;
+    --paper:#FCF9F4;
+    --paper-2:#F3ECE1;
+    --ink:#3B2317;
+    --ink-2:#67534A;
+    --pencil:#8E7B6D;
+    --pink:#EC78CF;
+    --pink-ink:#B8237F;
+    --peri:#98A4E8;
+    --peri-ink:#4D5BBE;
+    --yellow:#FFE55C;
+    --rule:rgba(59,35,23,.14);
+    --rule-2:rgba(59,35,23,.3);
+    --shadow:0 1px 2px rgba(59,35,23,.12), 0 6px 14px -8px rgba(59,35,23,.35);
+    --fd:"Suez One","Arial Hebrew",Georgia,serif;
+    --fp:"Karantina","Arial Narrow","Arial Hebrew",sans-serif;
+    --fh:"Gveret Levin AlefAlefAlef","Comic Sans MS",cursive;
+    --fb:"Assistant","Arial Hebrew",Helvetica,sans-serif;
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--board);
+    color:var(--ink);
+    font-family:var(--fb);
+    -webkit-font-smoothing:antialiased;
+  }
+
+  /* ===== the board ===== */
+  .page{
+    direction:rtl;
+    position:relative;
+    min-height:100vh;
+    padding:0 0 110px;
+    overflow:hidden;
+    background:
+      radial-gradient(1.2px 1.2px at 12% 18%, rgba(59,35,23,.09) 50%, transparent 51%),
+      radial-gradient(1px 1px at 68% 42%, rgba(59,35,23,.08) 50%, transparent 51%),
+      radial-gradient(1.4px 1.4px at 35% 77%, rgba(255,255,255,.5) 50%, transparent 51%),
+      radial-gradient(1px 1px at 88% 86%, rgba(59,35,23,.07) 50%, transparent 51%),
+      radial-gradient(1px 1px at 52% 9%, rgba(255,255,255,.45) 50%, transparent 51%),
+      linear-gradient(180deg,var(--board) 0%,var(--board-2) 100%);
+    background-size:230px 230px,310px 310px,270px 270px,190px 190px,350px 350px,100% 100%;
+  }
+  .w{width:100%;max-width:600px;margin:0 auto;padding:0 20px;position:relative}
+
+  /* ===== type ===== */
+  h1,h2,h3{margin:0;text-wrap:balance}
+  h2{font-family:var(--fd);font-size:clamp(1.55rem,6.2vw,2.05rem);line-height:1.2;font-weight:400;margin-bottom:14px}
+  h3{font-family:var(--fd);font-size:1.08rem;line-height:1.35;font-weight:400;margin-bottom:6px}
+  p{font-size:1.03rem;line-height:1.78;margin:0 0 14px;color:var(--ink-2);font-weight:400}
+  p:last-child{margin-bottom:0}
+  p b,strong{font-weight:700;color:var(--ink)}
+  .hand{font-family:var(--fh);color:var(--pink-ink);line-height:1.15}
+  .pencil{font-family:var(--fh);color:var(--pencil);line-height:1.2}
+  .mark{
+    background:linear-gradient(100deg,rgba(255,229,92,0) 2%,rgba(255,229,92,.95) 5%,rgba(255,229,92,.9) 95%,rgba(255,229,92,0) 98%);
+    padding:0 .15em;border-radius:.15em;
+  }
+  .mark.p{background:linear-gradient(100deg,rgba(236,120,207,0) 2%,rgba(236,120,207,.5) 5%,rgba(236,120,207,.45) 95%,rgba(236,120,207,0) 98%)}
+
+  /* ===== paper sheets ===== */
+  .sheet{
+    position:relative;
+    background:var(--paper);
+    padding:28px 24px 30px;
+    box-shadow:var(--shadow);
+    border-radius:2px;
+  }
+  .sheet.lined{
+    background:
+      repeating-linear-gradient(180deg, transparent 0 31px, rgba(152,164,232,.32) 31px 32px),
+      var(--paper);
+    background-position:0 18px;
+  }
+  .sheet.kraft{background:#EBDFCB}
+  .sheet.pinkp{background:#FBE4F4}
+  .sheet.yellowp{background:var(--yellow)}
+  .sheet.tilt-l{transform:rotate(-.8deg)}
+  .sheet.tilt-r{transform:rotate(.7deg)}
+  .sheet .inner{transform:none}
+
+  /* label tab on a sheet (the "eyebrow") */
+  .tab{
+    position:absolute;top:-13px;inset-inline-start:18px;
+    font-family:var(--fh);font-size:1.15rem;color:var(--ink);
+    background:var(--yellow);padding:3px 12px 1px;
+    transform:rotate(-2deg);
+    box-shadow:0 2px 3px rgba(59,35,23,.18);
+  }
+  .tab.peri{background:var(--peri);color:#fff}
+  .tab.pink{background:var(--pink);color:#fff}
+
+  /* ===== tape ===== */
+  .tape{
+    position:absolute;z-index:5;pointer-events:none;
+    width:92px;height:26px;
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.18) 0 3px, transparent 3px 7px),
+      rgba(236,120,207,.62);
+    box-shadow:0 1px 2px rgba(59,35,23,.2);
+    opacity:.95;
+  }
+  .tape.b{background:repeating-linear-gradient(90deg, rgba(255,255,255,.18) 0 3px, transparent 3px 7px),rgba(152,164,232,.66)}
+  .tape.y{background:repeating-linear-gradient(90deg, rgba(255,255,255,.18) 0 3px, transparent 3px 7px),rgba(255,229,92,.78)}
+  .tape.k{background:repeating-linear-gradient(90deg, rgba(255,255,255,.14) 0 3px, transparent 3px 7px),rgba(235,223,203,.9)}
+  .tape.tl{top:-11px;inset-inline-start:-18px;transform:rotate(-38deg)}
+  .tape.tr{top:-11px;inset-inline-end:-18px;transform:rotate(38deg)}
+  .tape.tc{top:-12px;inset-inline-start:50%;margin-inline-start:-46px;transform:rotate(-2deg)}
+  .tape.bl{bottom:-11px;inset-inline-start:-18px;transform:rotate(36deg)}
+  .tape.br{bottom:-11px;inset-inline-end:-18px;transform:rotate(-40deg)}
+
+  /* push pin */
+  .pin{
+    position:absolute;z-index:6;top:-9px;inset-inline-start:50%;margin-inline-start:-9px;
+    width:18px;height:18px;border-radius:50%;
+    background:radial-gradient(circle at 35% 32%, #FFB9E8 0, var(--pink) 40%, var(--pink-ink) 100%);
+    box-shadow:0 3px 4px rgba(59,35,23,.35);
+  }
+  .pin.peri{background:radial-gradient(circle at 35% 32%, #D6DBFA 0, var(--peri) 40%, var(--peri-ink) 100%)}
+
+  /* ===== photo prints ===== */
+  .print{
+    position:relative;margin:0;
+    background:#fff;padding:7px 7px 8px;
+    box-shadow:var(--shadow);
+  }
+  .print img,.print video{display:block;width:100%;height:100%;object-fit:cover}
+  .print .ph{overflow:hidden;background:var(--paper-2)}
+  .print figcaption{
+    font-family:var(--fh);font-size:1.1rem;color:var(--ink);
+    text-align:center;padding:8px 2px 2px;line-height:1.15;
+  }
+  .print.polaroid{padding:8px 8px 34px}
+
+  /* ===== cut-out words ===== */
+  .cut{
+    display:inline-block;
+    padding:.02em .22em .06em;
+    line-height:1.05;
+    background:var(--paper);
+    box-shadow:0 1px 2px rgba(59,35,23,.18), 0 4px 10px -6px rgba(59,35,23,.4);
+    clip-path:polygon(0 3%, 7% 0, 24% 2%, 41% 0, 58% 2%, 76% 0, 93% 2%, 100% 0, 100% 96%, 94% 100%, 77% 98%, 60% 100%, 42% 98%, 25% 100%, 8% 98%, 0 100%);
+  }
+  .cut.serif{font-family:var(--fd)}
+  .cut.poster{font-family:var(--fp);font-weight:700;letter-spacing:.005em}
+  .cut.pinkbg{background:var(--pink);color:#fff}
+  .cut.inkbg{background:var(--ink);color:var(--paper)}
+  .cut.yellowbg{background:var(--yellow)}
+
+  /* ===== sticky notes ===== */
+  .sticky{
+    position:relative;
+    background:var(--yellow);
+    padding:16px 16px 18px;
+    box-shadow:0 1px 1px rgba(59,35,23,.1), 0 10px 16px -12px rgba(59,35,23,.55);
+    font-family:var(--fh);color:var(--ink);line-height:1.2;
+  }
+  .sticky::after{
+    content:"";position:absolute;inset-inline-start:0;bottom:0;
+    border-style:solid;border-width:0 0 18px 18px;
+    border-color:transparent transparent rgba(59,35,23,.1) transparent;
+  }
+  .sticky.pink{background:#FBD3EF}
+  .sticky.peri{background:#DCE1FA}
+
+  /* ===== cta ===== */
+  .cta{
+    font-family:var(--fb);
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    text-decoration:none;text-align:center;
+    font-weight:800;font-size:1.08rem;color:var(--paper);
+    background:var(--ink);
+    padding:17px 24px;border-radius:3px;
+    box-shadow:0 2px 0 rgba(59,35,23,.35), 0 10px 18px -12px rgba(59,35,23,.7);
+    transition:transform .12s ease, background .15s ease;
+  }
+  .cta:hover{background:var(--pink-ink);transform:translateY(-1px)}
+  .cta:focus-visible{outline:3px solid var(--peri-ink);outline-offset:3px}
+  .cta small{font-weight:400;font-size:.8rem;opacity:.8}
+  .note{font-size:.8rem;color:var(--ink-2);margin:10px 0 0;text-align:center}
+
+  /* ===== hero ===== */
+  .hero{padding:30px 0 0}
+  .lockup{
+    display:inline-flex;align-items:center;gap:12px;
+    background:var(--paper);padding:10px 16px 10px 14px;
+    box-shadow:var(--shadow);position:relative;
+    transform:rotate(-1.2deg);margin-bottom:34px;
+  }
+  .lockup .l1 img{display:block;width:78px;height:auto}
+  .lockup .amp{font-size:.66rem;font-weight:700;letter-spacing:.14em;color:var(--pencil)}
+  .lockup .l2 img{display:block;height:40px;width:auto}
+  .lockup .hole{position:absolute;top:50%;inset-inline-end:-7px;width:12px;height:12px;border-radius:50%;background:var(--board);box-shadow:inset 0 1px 2px rgba(59,35,23,.4);transform:translateY(-50%)}
+
+  .h1{
+    display:flex;flex-direction:column;align-items:flex-start;gap:8px;
+    font-size:clamp(2.5rem,12vw,4rem);
+    margin:0 0 20px;
+  }
+  .h1 .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .h1 .cut.serif{font-size:.78em}
+  .h1 .cut.poster{font-size:1.28em;transform:rotate(-2.2deg)}
+  .h1 .r1{transform:rotate(1.1deg)}
+  .h1 .r2{transform:rotate(-.6deg)}
+  .yr{
+    font-family:var(--fp);font-weight:700;font-size:1.3em;line-height:1;
+    color:var(--pink);text-shadow:2px 2px 0 var(--paper);
+    letter-spacing:.01em;
+  }
+  .lede{
+    font-size:1.12rem;line-height:1.7;color:var(--ink);max-width:33ch;
+    margin:0 0 26px;
+  }
+  .lede b{font-weight:700}
+
+  /* hero board: photo + video + sticky */
+  .heroboard{position:relative;margin:0 -8px 0;padding-top:6px;min-height:420px}
+  .heroboard .p1{position:relative;width:70%;transform:rotate(-2.5deg);z-index:1}
+  .heroboard .p1 .ph{aspect-ratio:1}
+  .heroboard .p2{
+    position:absolute;inset-inline-end:0;top:120px;width:44%;z-index:2;
+    transform:rotate(3.5deg);
+  }
+  .heroboard .p2 .ph{aspect-ratio:9/16}
+  .heroboard .p2 figcaption{font-size:1rem}
+  .heroboard .s1{
+    position:absolute;inset-inline-start:2%;bottom:-18px;z-index:3;
+    width:58%;transform:rotate(-1.5deg);
+    font-size:1.3rem;
+  }
+  .heroboard .s1 b{display:block;font-family:var(--fp);font-weight:700;font-size:2.4rem;line-height:1;color:var(--ink);margin-bottom:4px;font-feature-settings:"tnum"}
+  .heroboard .s1 span{display:block}
+  .heroboard .arrow{position:absolute;inset-inline-end:36%;bottom:40px;width:74px;height:auto;z-index:4;transform:scaleX(-1) rotate(-20deg)}
+  .heroboard .arrow path{stroke:var(--pink-ink)}
+
+  .facts{
+    list-style:none;margin:48px 0 0;padding:0;
+    display:flex;flex-wrap:wrap;gap:8px;
+  }
+  .facts li{
+    font-family:var(--fb);font-size:.9rem;font-weight:600;color:var(--ink);
+    background:var(--paper);padding:8px 13px;
+    box-shadow:0 1px 2px rgba(59,35,23,.18);
+    transform:rotate(var(--r,0deg));
+  }
+  .facts li:nth-child(1){--r:-1.2deg}
+  .facts li:nth-child(2){--r:.8deg}
+  .facts li:nth-child(3){--r:-.5deg}
+  .facts li:nth-child(4){--r:1.3deg;background:var(--pink);color:#fff}
+  .facts li:nth-child(5){--r:-.9deg;background:var(--ink);color:var(--paper)}
+  .hero .cta{margin-top:22px}
+
+  /* ===== section spacing ===== */
+  .sec{margin-top:54px;position:relative}
+  .sec.first{margin-top:62px}
+
+  /* ===== scattered photos ===== */
+  .scatter{position:relative;margin:40px -10px 0;height:430px}
+  .scatter .print{position:absolute}
+  .scatter .a{inset-inline-start:0;top:0;width:60%;transform:rotate(-3deg);z-index:1}
+  .scatter .a .ph{aspect-ratio:4/3}
+  .scatter .b{inset-inline-end:0;top:50px;width:45%;transform:rotate(4deg);z-index:2}
+  .scatter .b .ph{aspect-ratio:1}
+  .scatter .c{inset-inline-start:14%;top:235px;width:42%;transform:rotate(2deg);z-index:3}
+  .scatter .c .ph{aspect-ratio:1}
+  .scatter .d{inset-inline-end:8%;top:255px;width:40%;transform:rotate(-5deg);z-index:2}
+  .scatter .d .ph{aspect-ratio:1}
+  .scatter .cap{
+    position:absolute;inset-inline-start:58%;top:6px;width:40%;z-index:4;
+    font-size:1.35rem;text-align:center;transform:rotate(3deg);
+  }
+  .scatter .cap svg{display:block;width:64px;height:auto;margin:4px auto 0;transform:rotate(14deg)}
+  .scatter .cap svg path{stroke:var(--pink-ink)}
+
+  /* ===== goals: two index cards ===== */
+  .cards{display:grid;gap:22px;margin-top:8px}
+  .card{
+    position:relative;
+    background:
+      repeating-linear-gradient(180deg, transparent 0 29px, rgba(236,120,207,.28) 29px 30px),
+      var(--paper);
+    background-position:0 52px;
+    padding:20px 22px 22px;
+    box-shadow:var(--shadow);
+    border-top:3px solid var(--pink);
+  }
+  .card:nth-child(2){border-top-color:var(--peri);background-image:repeating-linear-gradient(180deg, transparent 0 29px, rgba(152,164,232,.32) 29px 30px)}
+  .card:nth-child(1){transform:rotate(-.9deg)}
+  .card:nth-child(2){transform:rotate(1deg)}
+  .card h3{font-size:1.2rem;margin-bottom:10px}
+  .card .num{font-family:var(--fh);font-size:1.4rem;color:var(--pink-ink);margin-inline-end:6px}
+  .card:nth-child(2) .num{color:var(--peri-ink)}
+  .card p{font-size:.98rem;line-height:1.72}
+
+  /* ===== checklist ===== */
+  .check{list-style:none;margin:0;padding:0}
+  .check li{
+    display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start;
+    padding:10px 0 12px;
+  }
+  .check li + li{border-top:1px dashed var(--rule-2)}
+  .box{
+    width:22px;height:22px;margin-top:4px;
+    border:2px solid var(--ink);border-radius:3px;position:relative;
+    background:var(--paper);
+  }
+  .box svg{position:absolute;inset:-7px -8px -2px -2px;width:32px;height:30px}
+  .box svg path{stroke:var(--pink-ink);stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+  .check h3{font-size:1.05rem;margin-bottom:3px}
+  .check p{font-size:.94rem;line-height:1.65}
+
+  /* ===== big quote as cut-out words ===== */
+  .quote{
+    margin:52px 0 0;text-align:center;
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+  }
+  .quote .cut{font-size:clamp(1.7rem,7.4vw,2.5rem)}
+  .quote .cut.serif{font-size:clamp(1.45rem,6.2vw,2.1rem)}
+  .quote .sub{font-size:1.35rem;margin-top:10px;transform:rotate(-1.5deg)}
+
+  /* ===== program ===== */
+  .prog{list-style:none;margin:0;padding:0}
+  .prog li{
+    display:grid;grid-template-columns:62px 1fr;gap:14px;
+    padding:14px 0 16px;
+  }
+  .prog li + li{border-top:1px solid var(--rule)}
+  .ptime{
+    font-family:var(--fh);font-size:1.5rem;line-height:1;color:var(--ink);
+    padding-top:4px;font-feature-settings:"tnum";
+  }
+  .prog li.meal .ptime{color:var(--pink-ink)}
+  .pwho{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.1em;
+    color:#fff;background:var(--peri-ink);padding:2px 8px 1px;border-radius:2px;
+    margin-inline-start:6px;vertical-align:middle;transform:rotate(-2deg);
+  }
+  .prog li.meal .pwho{display:none}
+  .prog h3{font-size:1.08rem;display:inline;margin:0}
+  .prog p{font-size:.94rem;line-height:1.66;margin:6px 0 8px}
+  .ptake{
+    display:block;font-size:.86rem;font-weight:700;line-height:1.5;
+    color:var(--ink);
+    padding:6px 10px;background:rgba(255,229,92,.55);
+    border-inline-start:3px solid var(--yellow);
+  }
+  .pfig{margin:10px 0 2px;width:62%;transform:rotate(-1.6deg)}
+  .pfig .ph{aspect-ratio:4/3}
+  .pfig.alt{transform:rotate(1.8deg);margin-inline-start:auto}
+
+  .creed{
+    margin:34px -24px -30px;padding:24px 24px 26px;
+    background:var(--ink);color:var(--paper);text-align:center;
+  }
+  .creed b{display:block;font-family:var(--fd);font-weight:400;font-size:1.3rem;line-height:1.35;margin-bottom:4px}
+  .creed span{font-family:var(--fh);font-size:1.3rem;color:var(--pink)}
+
+  /* ===== hosts ===== */
+  .hosts{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start;margin-top:10px}
+  .hosts .print{transform:rotate(-2.4deg)}
+  .hosts .print + .print{transform:rotate(2deg);margin-top:26px}
+  .hosts .ph{aspect-ratio:1}
+  .hosts figcaption{font-size:1.25rem}
+  .hosts figcaption small{display:block;font-family:var(--fb);font-size:.72rem;font-weight:700;letter-spacing:.08em;color:var(--pink-ink);margin-top:3px}
+  .bios{margin-top:26px;display:grid;gap:16px}
+  .bio{padding-inline-start:14px;border-inline-start:3px solid var(--pink)}
+  .bio + .bio{border-color:var(--peri)}
+  .bio b{font-family:var(--fd);font-weight:400;font-size:1.05rem;display:block;margin-bottom:2px}
+  .bio p{font-size:.94rem;line-height:1.66}
+
+  /* ===== fit ===== */
+  .fit{display:grid;gap:18px;margin-top:6px}
+  .fit .sticky{font-family:var(--fb);padding:18px 18px 22px}
+  .fit .sticky:first-child{transform:rotate(-1deg)}
+  .fit .sticky:last-child{transform:rotate(1.2deg)}
+  .fit h3{font-family:var(--fh);font-size:1.5rem;margin-bottom:10px}
+  .fit ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .fit li{display:grid;grid-template-columns:20px 1fr;gap:10px;font-size:.96rem;line-height:1.6;color:var(--ink)}
+  .fit li i{font-style:normal;font-family:var(--fh);font-size:1.3rem;line-height:1.1}
+  .fit.y li i{color:var(--peri-ink)}
+  .fit .n li i{color:var(--pink-ink)}
+
+  /* ===== details: the ticket ===== */
+  .ticket{
+    position:relative;margin-top:10px;
+    background:var(--paper);box-shadow:var(--shadow);
+    transform:rotate(-.6deg);
+  }
+  .ticket .top{padding:22px 22px 18px}
+  .rows{list-style:none;margin:0;padding:0}
+  .rows li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;font-size:.98rem}
+  .rows li + li{border-top:1px dotted var(--rule-2)}
+  .rows .k{color:var(--pencil);font-family:var(--fh);font-size:1.2rem}
+  .rows .v{font-weight:700;text-align:left}
+  .perf{
+    position:relative;height:0;border-top:2px dashed var(--board-2);margin:0 8px;
+  }
+  .perf::before,.perf::after{
+    content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--board);
+    box-shadow:inset 0 1px 2px rgba(59,35,23,.25);
+  }
+  .perf::before{inset-inline-start:-20px}
+  .perf::after{inset-inline-end:-20px}
+  .incl{list-style:none;margin:0;padding:18px 22px 20px;display:grid;gap:8px}
+  .incl li{display:grid;grid-template-columns:18px 1fr;gap:10px;font-size:.95rem;line-height:1.6;color:var(--ink-2)}
+  .incl li i{font-style:normal;font-family:var(--fh);color:var(--pink-ink);font-size:1.2rem;line-height:1.3}
+  .pricebar{
+    display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding:18px 22px 22px;background:var(--paper-2);
+  }
+  .pricebar .n{position:relative;font-family:var(--fp);font-weight:700;font-size:3.6rem;line-height:.9;color:var(--ink)}
+  .pricebar .n small{font-family:var(--fd);font-size:1.3rem;color:var(--pink-ink);margin-inline-start:4px}
+  .pricebar .n svg{position:absolute;inset:-18% -14%;width:128%;height:136%;pointer-events:none}
+  .pricebar .n svg path{stroke:var(--pink);stroke-width:2.6;fill:none;stroke-linecap:round}
+  .pricebar .t{font-size:.86rem;line-height:1.5;color:var(--ink-2);text-align:left;font-family:var(--fh);font-size:1.15rem;color:var(--ink)}
+  .stamp{
+    position:absolute;top:-44px;inset-inline-end:-8px;z-index:3;
+    width:98px;height:98px;transform:rotate(12deg);
+  }
+  .stamp svg{width:100%;height:100%;display:block}
+
+  /* ===== closing ===== */
+  .close{
+    position:relative;margin-top:60px;
+    background:var(--pink);color:#fff;
+    padding:34px 24px 30px;
+    box-shadow:var(--shadow);
+    transform:rotate(.6deg);
+  }
+  .close h2{color:#fff;font-size:clamp(1.7rem,7vw,2.3rem)}
+  .close p{color:rgba(255,255,255,.92)}
+  .close .cta{background:var(--ink);color:var(--paper);margin-top:20px}
+  .close .cta:hover{background:#fff;color:var(--ink)}
+  .close .note{color:rgba(255,255,255,.85)}
+  .close .ask{
+    display:flex;align-items:center;justify-content:center;gap:8px;
+    margin-top:14px;padding:12px 16px;
+    text-decoration:none;font-size:.95rem;font-weight:700;color:#fff;
+    border:2px solid rgba(255,255,255,.7);border-radius:3px;
+  }
+  .close .ask:hover{background:rgba(255,255,255,.14)}
+  .close .ask svg{width:18px;height:18px;flex:none}
+  .close .handnote{
+    position:absolute;top:-30px;inset-inline-end:14px;
+    font-size:1.5rem;color:var(--ink);transform:rotate(4deg);
+    background:var(--yellow);padding:6px 14px 4px;
+    box-shadow:0 2px 3px rgba(59,35,23,.2);
+  }
+  .closeprint{width:52%;margin:0 auto 0 0;transform:rotate(-3deg);position:relative;z-index:2;margin-bottom:-26px}
+  .closeprint .ph{aspect-ratio:1}
+
+  /* ===== faq ===== */
+  .faq details{border-top:1px dashed var(--rule-2)}
+  .faq details:last-of-type{border-bottom:1px dashed var(--rule-2)}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:15px 32px 15px 0;position:relative;
+    font-weight:700;font-size:1rem;line-height:1.45;
+  }
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::before{
+    content:"+";position:absolute;right:2px;top:12px;
+    font-family:var(--fh);font-size:1.6rem;color:var(--pink-ink);line-height:1;
+  }
+  .faq details[open] summary::before{content:"-"}
+  .faq summary:focus-visible{outline:2px solid var(--peri-ink);outline-offset:2px}
+  .faq .a{padding:0 32px 16px 0}
+  .faq .a p{font-size:.95rem;line-height:1.72}
+
+  /* ===== footer ===== */
+  .foot{margin-top:56px}
+  .duo{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+  .duo img{display:block;height:auto}
+  .duo .l1 img{width:96px}
+  .duo .l2 img{height:52px}
+  .duo .amp{font-size:.68rem;font-weight:700;letter-spacing:.14em;color:var(--pencil)}
+  .foot .tag{font-size:.72rem;font-weight:700;letter-spacing:.26em;color:var(--pencil);margin:0 0 18px}
+  .contact{display:grid;gap:8px}
+  .cbtn{
+    display:flex;align-items:center;gap:12px;text-decoration:none;
+    background:var(--paper);padding:11px 14px;
+    box-shadow:0 1px 2px rgba(59,35,23,.16);
+    transform:rotate(var(--r,0deg));
+  }
+  .cbtn:nth-child(1){--r:-.5deg}
+  .cbtn:nth-child(2){--r:.6deg}
+  .cbtn:nth-child(3){--r:-.4deg}
+  .cbtn:nth-child(4){--r:.5deg}
+  .cbtn:hover{background:#fff}
+  .cbtn:focus-visible{outline:2px solid var(--peri-ink);outline-offset:-2px}
+  .cico{width:30px;height:30px;flex:none;display:grid;place-items:center;border-radius:6px}
+  .cico svg{width:17px;height:17px;display:block}
+  .cbtn.ig .cico{background:linear-gradient(42deg,#FBD24B 2%,#F8873B 24%,#EE2A7B 55%,#9B37C9 78%,#5A4DE0 100%)}
+  .cbtn.wa .cico{background:#22C35E}
+  .cbtn.tel .cico{background:var(--ink)}
+  .clab b{display:block;font-size:.92rem;font-weight:700;color:var(--ink)}
+  .clab small{display:block;font-size:.74rem;color:var(--pencil);margin-top:1px}
+
+  /* ===== sticky bar ===== */
+  .bar{
+    position:fixed;inset-inline:0;bottom:0;z-index:20;direction:rtl;
+    background:rgba(252,249,244,.97);
+    backdrop-filter:blur(8px);
+    border-top:2px solid var(--ink);
+    padding:10px 20px calc(10px + env(safe-area-inset-bottom));
+  }
+  .bar-in{max-width:600px;margin:0 auto;display:flex;align-items:center;gap:14px}
+  .bt{flex:1;min-width:0}
+  .bt b{display:block;font-family:var(--fh);font-size:1.25rem;line-height:1.1}
+  .bt small{display:block;font-size:.78rem;color:var(--ink-2);margin-top:2px;font-weight:600}
+  .bar .cta{flex:0 0 auto;padding:12px 22px;font-size:.98rem}
+
+  @media (min-width:640px){
+    .w{padding:0 28px}
+    .heroboard{min-height:470px}
+    .scatter{height:470px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none !important}}
+</style>
+
+<div class="page" dir="rtl">
+
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="w">
+      <div class="lockup">
+        <span class="l1"><img src="assets/wmnew-pink.png" alt="Ness"></span>
+        <span class="amp">בשיתוף</span>
+        <span class="l2"><img src="assets/ziv-logo.png" alt="זיו נבון"></span>
+        <span class="hole" aria-hidden="true"></span>
+      </div>
+
+      <h1 class="h1">
+        <span class="row">
+          <span class="cut serif r1">את לא רק</span>
+        </span>
+        <span class="row">
+          <span class="cut poster pinkbg">בעלת עסק</span>
+        </span>
+      </h1>
+
+      <p class="lede">ויום אחד בשנה שווה לעצור ולזכור את זה. יום סדנאות לבעלות עסקים לקראת <b>2027</b>, עם נסיה ורדי וזיו נבון.</p>
+
+      <div class="heroboard">
+        <figure class="print p1">
+          <span class="tape tl" aria-hidden="true"></span>
+          <span class="tape br b" aria-hidden="true"></span>
+          <div class="ph"><img src="assets/c-women.jpg" alt="שלוש משתתפות מחייכות בריטריט הקודם"></div>
+        </figure>
+        <figure class="print p2">
+          <span class="tape tc y" aria-hidden="true"></span>
+          <div class="ph"><video src="assets/retreat.mp4" poster="assets/retreat-poster.jpg" autoplay muted loop playsinline aria-label="סרטון מהריטריט הקודם"></video></div>
+          <figcaption>מהריטריט הקודם, דצמבר 2025</figcaption>
+        </figure>
+        <svg class="arrow" viewBox="0 0 80 50" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 8c18 2 40 10 60 30"/>
+          <path d="M52 36l12 3 1-12"/>
+        </svg>
+        <div class="sticky s1">
+          <b>14.12</b>
+          <span>יום שני, 10:30 עד 17:30</span>
+          <span>זבולון 4, תל אביב</span>
+        </div>
+      </div>
+
+      <ul class="facts">
+        <li>7 תחנות</li>
+        <li>2 מנחות</li>
+        <li>ארוחת בוקר וצהריים</li>
+        <li>20 מקומות</li>
+        <li>279 ₪</li>
+      </ul>
+
+      <a class="cta" href="https://app.icount.co.il/m/51c87" target="_blank" rel="noopener">לתפוס מקום <small>· תשלום מאובטח, ביטול עד 7.12</small></a>
+    </div>
+  </header>
+
+  <div class="w">
+
+    <!-- ===== PAIN ===== -->
+    <section class="sec first">
+      <div class="sheet lined tilt-l">
+        <span class="tab">למה עכשיו</span>
+        <h2>את מנהלת עסק שלם, ורוב הזמן את עושה את זה <span class="mark">לבד</span></h2>
+        <p>יש לך מי שקונה ממך, מי שממליץ עלייך, ומי שמחכה שתפתחי. ואין לך את מי לשאול.</p>
+        <p>לא על ההתלבטות של אתמול, לא על המחיר שאת מתביישת להעלות, ולא על זה שאת עייפה דווקא עכשיו כשזה סוף סוף עובד. כי מי שמסביבך אוהב אותך, אבל לא באמת מבין איך זה להחזיק עסק על הגב.</p>
+        <p><b>ועוד שנה נגמרת.</b> ובין כל מה שרץ, לא היה אפילו יום אחד שבו עצרת ושאלת לאן את רוצה שכל זה ילך.</p>
+      </div>
+    </section>
+
+    <div class="scatter" aria-label="תמונות מהריטריט הקודם">
+      <figure class="print a">
+        <span class="tape tl b" aria-hidden="true"></span>
+        <div class="ph"><img src="assets/board-1.jpg" alt="גוזרות ומדביקות לוח חזון"></div>
+      </figure>
+      <div class="cap hand">
+        וזה מה שקורה כשיושבות ביחד
+        <svg viewBox="0 0 80 50" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 6c10 14 24 26 48 32"/>
+          <path d="M44 42l12-2-4-11"/>
+        </svg>
+      </div>
+      <figure class="print b">
+        <span class="pin" aria-hidden="true"></span>
+        <div class="ph"><img src="assets/c-journal.jpg" alt="כותבת ביומן"></div>
+      </figure>
+      <figure class="print c">
+        <span class="tape tr" aria-hidden="true"></span>
+        <div class="ph"><img src="assets/c-talk.jpg" alt="שיחה בין משתתפות"></div>
+      </figure>
+      <figure class="print d">
+        <span class="pin peri" aria-hidden="true"></span>
+        <div class="ph"><img src="assets/c-sweets.jpg" alt="עוגיות ולחמניות על השולחן"></div>
+      </figure>
+    </div>
+
+    <!-- ===== GOALS ===== -->
+    <section class="sec">
+      <h2 style="margin-bottom:22px"><span class="cut serif">על מה היום הזה בנוי</span></h2>
+      <p class="pencil" style="font-size:1.35rem;margin:-6px 0 20px 0;transform:rotate(-1deg)">שתי מטרות. זהו</p>
+      <div class="cards">
+        <div class="card">
+          <h3><span class="num">1</span>קהילה, ותחושה שאת לא לבד</h3>
+          <p>בעלות עסקים רבות מתנהלות לבד מול הכל. היום הזה נותן לך מקום להרגיש שייכת ← לא נטוורקינג עם כרטיסי ביקור, אלא נשים שאת יוצאת איתן בקשר אמיתי.</p>
+        </div>
+        <div class="card">
+          <h3><span class="num">2</span>השראה ואנרגיה לקראת 2027</h3>
+          <p>לא נבנה כאן תוכנית עבודה מפורטת. נעצור לרגע, נסתכל קדימה, ניקח כלים חדשים ונתחבר לחזון ← כדי שתתחילי את השנה מלאה ולא שחוקה.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TAKEAWAYS ===== -->
+    <section class="sec">
+      <div class="sheet tilt-r">
+        <span class="tab peri">מה את לוקחת הביתה</span>
+        <span class="tape tc k" aria-hidden="true"></span>
+        <ul class="check">
+          <li><span class="box"><svg viewBox="0 0 32 30"><path d="M5 15l8 9L29 3"/></svg></span><div><h3>לוח חזון ל-2027, ביד</h3><p>לא רק עסקי ← גם אישי, זוגי ומשפחתי. לוח שעיצבת בעצמך ועולה איתך הביתה</p></div></li>
+          <li><span class="box"><svg viewBox="0 0 32 30"><path d="M5 15l8 9L29 3"/></svg></span><div><h3>עוזרת אישית ב-AI שכבר עובדת</h3><p>יוצאת מהיום עם לפחות משימה אחת שאת עושה כל שבוע ← עברה אליה</p></div></li>
+          <li><span class="box"><svg viewBox="0 0 32 30"><path d="M5 15l8 9L29 3"/></svg></span><div><h3>חוברת UGC</h3><p>חוברת שמלווה את הסדנה, כדי שהכלים יישארו איתך גם אחרי</p></div></li>
+          <li><span class="box"><svg viewBox="0 0 32 30"><path d="M5 15l8 9L29 3"/></svg></span><div><h3>לדעת לייצר תוכן UGC</h3><p>מה זה, מה ההבדל בינו לפרסומת רגילה, ואיך מייצרים תוכן אותנטי שמשרת עסק</p></div></li>
+          <li><span class="box"><svg viewBox="0 0 32 30"><path d="M5 15l8 9L29 3"/></svg></span><div><h3>חזון ברור לשנה</h3><p>מה את רוצה להשיג, מה שווה להמשיך לקחת איתך, ומה כדאי כבר לשחרר</p></div></li>
+          <li><span class="box"><svg viewBox="0 0 32 30"><path d="M5 15l8 9L29 3"/></svg></span><div><h3>עשרים נשים שמבינות</h3><p>מעגל שיח אינטימי, ובעלות עסקים שאת ממשיכה איתן אחרי שהיום נגמר</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="quote">
+      <span class="cut poster inkbg">אנחנו לא רק</span>
+      <span class="cut serif yellowbg">בעלות עסקים</span>
+      <span class="hand sub">וזה בדיוק מה שהיום הזה בא להזכיר</span>
+    </div>
+
+    <!-- ===== PROGRAM ===== -->
+    <section class="sec">
+      <div class="sheet">
+        <span class="tab">התכנית</span>
+        <span class="tape tl b" aria-hidden="true"></span>
+        <h2>שבע תחנות, מ-10:30 עד 5 וחצי</h2>
+        <ol class="prog">
+          <li class="meal">
+            <span class="ptime">10:30</span>
+            <div>
+              <h3>ארוחת בוקר והתכנסות</h3>
+              <p>מגיעות, מתיישבות, אוכלות ומתחילות להכיר. בלי לחץ ובלי הרצאת פתיחה</p>
+              <span class="ptake">יוצאת עם ← כניסה רכה, ופנים מוכרות עוד לפני שהתחלנו</span>
+            </div>
+          </li>
+          <li>
+            <span class="ptime">11:00</span>
+            <div>
+              <h3>מחזון למציאות</h3><span class="pwho">נסיה</span>
+              <p>פותחות את היום בחזון לשנה הקרובה. מה את מתכננת ורוצה להשיג ב-2027, מה עבד לך בשנה שעברה ושווה לקחת הלאה, מה מעכב אותך וכדאי לשחרר, ואיך מתקדמים לשם מתוך בהירות ולא מתוך לחץ</p>
+              <span class="ptake">יוצאת עם ← חזון ברור לשנה, ורשימה קצרה של מה ממשיך ומה נגמר</span>
+            </div>
+          </li>
+          <li>
+            <span class="ptime">12:15</span>
+            <div>
+              <h3>יצירת תוכן UGC</h3><span class="pwho">זיו</span>
+              <p>מה זה בכלל UGC ואיך הוא עובד. איך יוצרים תוכן אותנטי שמשרת את העסק, מה ההבדל בין פרסומת רגילה לפרסומת בסגנון UGC, ותרגול מעשי. מתאים גם למי שמייצרת תוכן לעסק שלה וגם למי שרוצה לייצר לעסקים אחרים</p>
+              <figure class="print pfig">
+                <span class="tape tl y" aria-hidden="true"></span>
+                <div class="ph"><img src="assets/ugc-shoot.jpg" alt="צילום תוכן עם טבעת תאורה"></div>
+              </figure>
+              <span class="ptake">יוצאת עם ← חוברת מלווה, ותוכן ראשון שיצרת בעצמך</span>
+            </div>
+          </li>
+          <li class="meal">
+            <span class="ptime">13:15</span>
+            <div>
+              <h3>ארוחת צהריים</h3>
+              <p>עוצרות לאכול. זו לא הפסקה טכנית ← זה הזמן של החיבור והשיחות שקורות בין הצלחות</p>
+              <span class="ptake">יוצאת עם ← ארוחה טובה וכמה נשים שאת כבר מכירה</span>
+            </div>
+          </li>
+          <li>
+            <span class="ptime">14:15</span>
+            <div>
+              <h3>מעגל שיח</h3><span class="pwho">נסיה</span>
+              <p>מעגל פתוח ואינטימי. כל אחת מקבלת מקום לשאול, לשתף באתגר ולהתייעץ בכל נושא שמעסיק אותה. מרחב בטוח שבו לומדות אחת מהשנייה</p>
+              <span class="ptake">יוצאת עם ← תשובות אמיתיות, והבנה שאת ממש לא היחידה</span>
+            </div>
+          </li>
+          <li>
+            <span class="ptime">15:15</span>
+            <div>
+              <h3>בינה מלאכותית לעסק</h3><span class="pwho">זיו</span>
+              <p>איך משתמשים ב-AI כדי לייעל את העבודה ולחסוך זמן. בונות עוזרת אישית מבוססת AI שמותאמת לעסק שלך, ומעבירות אליה לפחות משימה אחת שאת מבצעת באופן שוטף</p>
+              <span class="ptake">יוצאת עם ← עוזרת אישית שעובדת, ומשימה אחת שכבר ירדה לך מהשולחן</span>
+            </div>
+          </li>
+          <li>
+            <span class="ptime">16:15</span>
+            <div>
+              <h3>לוח חזון אישי ועסקי</h3>
+              <p>שעה וחצי לסגור את היום ביצירה. לוח חזון ל-2027 שלא מתמקד רק בעסק ← גם במטרות האישיות, הזוגיות, המשפחתיות ובחלומות שעוד לא אמרת בקול</p>
+              <figure class="print pfig alt">
+                <span class="tape tr" aria-hidden="true"></span>
+                <div class="ph"><img src="assets/board-supplies.jpg" alt="מגזינים ומספריים על השולחן"></div>
+              </figure>
+              <span class="ptake">יוצאת עם ← לוח חזון פיזי שנתלה מול שולחן העבודה</span>
+            </div>
+          </li>
+        </ol>
+        <div class="creed">
+          <b>העסק הוא חלק מהחיים שלנו</b>
+          <span>אבל הוא לא כל מי שאנחנו</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOSTS ===== -->
+    <section class="sec">
+      <h2><span class="cut serif">את מי את פוגשת</span></h2>
+      <div class="hosts">
+        <figure class="print polaroid">
+          <span class="tape tc" aria-hidden="true"></span>
+          <div class="ph"><img src="assets/nessia.jpg" alt="נסיה ורדי"></div>
+          <figcaption>נסיה ורדי<small>מחזון למציאות · מעגל השיח</small></figcaption>
+        </figure>
+        <figure class="print polaroid">
+          <span class="tape tc b" aria-hidden="true"></span>
+          <div class="ph"><img src="assets/ziv.jpg" alt="זיו נבון"></div>
+          <figcaption>זיו נבון<small>תוכן UGC · בינה מלאכותית</small></figcaption>
+        </figure>
+      </div>
+      <div class="bios">
+        <div class="bio">
+          <b>נסיה ורדי</b>
+          <p>בעלת NESS · שיווק 360. מנהלת את השיווק של עסקים עם ותק ומלווה בעלות עסקים בבניית אסטרטגיה ובעבודה לפי יעדים</p>
+        </div>
+        <div class="bio">
+          <b>זיו נבון</b>
+          <p>מנהלת סושיאל ויוצרת תוכן UGC, ומפיקה ימי צילום לעסקים. מעבירה את שתי הסדנאות המעשיות של היום ← איך מייצרים תוכן שבאמת ממיר, ואיך בונים עוזרת AI שחוסכת שעות בעסק</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FIT ===== -->
+    <section class="sec">
+      <h2><span class="cut serif">למי זה מתאים, ולמי לא</span></h2>
+      <div class="fit y">
+        <div class="sticky">
+          <h3>מתאים לך אם</h3>
+          <ul>
+            <li><i>✓</i><span>יש לך עסק פעיל, או שאת יוצרת תוכן ורוצה להיכנס ל-2027 אחרת</span></li>
+            <li><i>✓</i><span>את עובדת לבד ומתגעגעת לחדר עם נשים שמבינות</span></li>
+            <li><i>✓</i><span>את רוצה לעצור ולהתמלא, לא לקבל עוד רשימת מטלות</span></li>
+            <li><i>✓</i><span>את מוכנה לכתוב, לצלם וליצור בעצמך, לא רק להקשיב</span></li>
+          </ul>
+        </div>
+        <div class="sticky pink n">
+          <h3>כנראה שלא אם</h3>
+          <ul>
+            <li><i>✕</i><span>את מחפשת תוכנית עבודה מפורטת ויעדים מדידים ← היום הזה הוא השראה וכלים, לא תכנון עסקי</span></li>
+            <li><i>✕</i><span>את מחפשת הרצאה שמקשיבים לה. פה עושות</span></li>
+            <li><i>✕</i><span>את עוד בשלב של לחשוב על עסק, בלי שום דבר שרץ בפועל</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DETAILS ===== -->
+    <section class="sec">
+      <h2><span class="cut serif">מה, מתי, איפה וכמה</span></h2>
+      <div class="ticket">
+        <span class="stamp" aria-hidden="true">
+          <svg viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="47" fill="none" stroke="#B8237F" stroke-width="2.5"/>
+            <circle cx="50" cy="50" r="40" fill="none" stroke="#B8237F" stroke-width="1" stroke-dasharray="3 3"/>
+            <text x="50" y="47" text-anchor="middle" font-family="Karantina, sans-serif" font-weight="700" font-size="30" fill="#B8237F">20</text>
+            <text x="50" y="63" text-anchor="middle" font-family="Assistant, sans-serif" font-weight="800" font-size="10" fill="#B8237F">מקומות בלבד</text>
+          </svg>
+        </span>
+        <div class="top">
+          <ul class="rows">
+            <li><span class="k">תאריך</span><span class="v">יום שני · 14.12.2026</span></li>
+            <li><span class="k">שעות</span><span class="v">10:30 ← 17:30</span></li>
+            <li><span class="k">מקום</span><span class="v">זבולון 4, תל אביב</span></li>
+            <li><span class="k">מקומות</span><span class="v">20</span></li>
+          </ul>
+        </div>
+        <div class="perf" aria-hidden="true"></div>
+        <ul class="incl">
+          <li><i>✓</i><span>סדנת "מחזון למציאות" עם נסיה</span></li>
+          <li><i>✓</i><span>סדנת יצירת תוכן UGC עם זיו, כולל חוברת מלווה</span></li>
+          <li><i>✓</i><span>מעגל שיח בהנחיית נסיה</span></li>
+          <li><i>✓</i><span>סדנת AI עם זיו, כולל בניית עוזרת אישית לעסק שלך</span></li>
+          <li><i>✓</i><span>סדנת לוח חזון אישי ועסקי, כולל כל החומרים</span></li>
+          <li><i>✓</i><span>לוח החזון עצמו, עולה איתך הביתה</span></li>
+          <li><i>✓</i><span>ארוחת בוקר וארוחת צהריים</span></li>
+        </ul>
+        <div class="pricebar">
+          <span class="n">279<small>₪</small>
+            <svg viewBox="0 0 160 90" aria-hidden="true"><path d="M82 9c36-2 70 12 70 35s-36 38-74 37S6 68 8 44 46 11 82 9z"/></svg>
+          </span>
+          <span class="t">כולל מע"מ<br>הכל כלול, בלי תוספות</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CLOSING ===== -->
+    <section class="sec" id="pay">
+      <figure class="print closeprint">
+        <span class="tape tr y" aria-hidden="true"></span>
+        <div class="ph"><img src="assets/c-board1.jpg" alt="משתתפת מציגה את לוח החזון שלה"></div>
+      </figure>
+      <div class="close">
+        <span class="handnote hand" style="color:#3B2317">נסגר כשנגמר</span>
+        <h2>עשרים מקומות. לא יותר</h2>
+        <p>זה לא טריק שיווקי. מעגל שיח אינטימי ושתי סדנאות מעשיות לא עובדים עם יותר מעשרים נשים, ולכן ההרשמה נסגרת כשהמקומות נגמרים.</p>
+        <a class="cta" href="https://app.icount.co.il/m/51c87" target="_blank" rel="noopener">לתפוס מקום · 279 ₪</a>
+        <p class="note">המקום נשמר רק אחרי תשלום · ביטול עד 7.12 בהחזר מלא</p>
+        <a class="ask" href="https://wa.me/972508363660?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%A1%D7%99%D7%94%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%94%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.1a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 1 1 12 20.1z"/></svg>
+          מתלבטת? שלחי לי הודעה ונדבר
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="sec">
+      <h2><span class="cut serif">שאלות ששואלות אותי</span></h2>
+      <div class="faq">
+        <details open>
+          <summary>AI נשמע לי טכני מדי. אני אבין בכלל על מה מדובר?</summary>
+          <div class="a"><p>כן. הסדנה בנויה למי שעוד לא נגעה בזה. אין קוד ואין מושגים ← יושבות ביחד ובונות לך עוזרת אישית שמותאמת לעסק שלך, עד שהיא עובדת.</p></div>
+        </details>
+        <details>
+          <summary>צריך להביא משהו?</summary>
+          <div class="a"><p><b>כן ← לפטופ.</b> בסדנת ה-AI את בונה עוזרת אישית בפועל, וזה לא עובד טוב מהטלפון. חוץ מזה: טלפון טעון, וכל החומרים ללוח מחכים לך על השולחן.</p></div>
+        </details>
+        <details>
+          <summary>אני לא יודעת לצלם. סדנת ה-UGC לא תהיה לי גבוהה מדי?</summary>
+          <div class="a"><p>לא. מתחילים מאפס, מבינים מה זה ואיך זה שונה מפרסומת רגילה, ואז מתרגלים. יוצאת עם חוברת שתישאר איתך.</p></div>
+        </details>
+        <details>
+          <summary>זה יום של תכנון עסקי?</summary>
+          <div class="a"><p>לא, ובכוונה. לא נבנה תוכנית עבודה מפורטת ← ניקח כלים, נתחבר לחזון, ונצא עם אנרגיה. מי שמחפשת תכנון עסקי מסודר, יש לנו מסלולי ליווי בדיוק בשביל זה.</p></div>
+        </details>
+        <details>
+          <summary>אני לא אמנותית. איך אני אעצב לוח חזון?</summary>
+          <div class="a"><p>אין פה אמנות ואין ציונים. יש שולחן עם חומרים, מספריים ודבק. הלוח הוא בשבילך ולא לתערוכה, ואין דרך לעשות אותו לא נכון.</p></div>
+        </details>
+        <details>
+          <summary>אפשר לבוא עם חברה?</summary>
+          <div class="a"><p>בשמחה. כל אחת נרשמת בנפרד, ואם תכתבי לי שאתן באות יחד נשים אותכן באותו שולחן.</p></div>
+        </details>
+        <details>
+          <summary>ומה אם בסוף לא אוכל לבוא?</summary>
+          <div class="a"><p>אפשר לבטל עד שבוע לפני היום ← כלומר עד <b>7 בדצמבר</b>, ולקבל החזר מלא. אחרי התאריך הזה המקום כבר שמור על שמך ולא ניתן לביטול, אבל אפשר להעביר אותו למישהי אחרת ← רק תעדכני אותי מי מגיעה במקומך.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="foot">
+      <div class="duo">
+        <span class="l1"><img src="assets/wmnew-pink.png" alt="Ness"></span>
+        <span class="amp">בשיתוף</span>
+        <span class="l2"><img src="assets/ziv-logo.png" alt="זיו נבון"></span>
+      </div>
+      <p class="tag">NESS · שיווק 360</p>
+      <div class="contact">
+        <a class="cbtn ig" href="https://www.instagram.com/nessiavardi" target="_blank" rel="noopener">
+          <span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.6"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="#fff" stroke="none"/></svg></span>
+          <span class="clab"><b>@nessiavardi</b><small>נסיה ורדי</small></span>
+        </a>
+        <a class="cbtn ig" href="https://www.instagram.com/ziv_navon_" target="_blank" rel="noopener">
+          <span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.6"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.4" cy="6.6" r="1.15" fill="#fff" stroke="none"/></svg></span>
+          <span class="clab"><b>@ziv_navon_</b><small>זיו נבון</small></span>
+        </a>
+        <a class="cbtn wa" href="https://wa.me/972508363660" target="_blank" rel="noopener">
+          <span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.1a8.1 8.1 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 1 1 12 20.1z"/><path d="M16.9 14.3c-.3-.1-1.6-.8-1.9-.9-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.2-.5-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4 0-.1-.6-1.5-.9-2-.2-.5-.4-.5-.6-.5h-.6c-.2 0-.5.1-.7.4-.2.3-.9.9-.9 2.3s1 2.7 1.1 2.9c.1.2 2 3 4.7 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.2-.3-.2-.5-.4z"/></svg></span>
+          <span class="clab"><b>וואטסאפ</b><small>לשאלות לפני ההרשמה</small></span>
+        </a>
+        <a class="cbtn tel" href="tel:0508363660">
+          <span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6.7 10.9a15.2 15.2 0 0 0 6.5 6.5l2.2-2.2c.3-.3.7-.3 1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .5 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.5-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.1 2.3z"/></svg></span>
+          <span class="clab"><b>050-836-3660</b><small>נסיה</small></span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+
+  <div class="bar">
+    <div class="bar-in">
+      <span class="bt"><b>14.12 · זבולון 4</b><small>20 מקומות · 279 ₪</small></span>
+      <a class="cta" href="https://app.icount.co.il/m/51c87" target="_blank" rel="noopener">להרשמה</a>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
